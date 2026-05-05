@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <!-- This file exists so Netlify registers the booking form at build time. It is never shown to users. -->
+    <form name="booking" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <input type="text" name="service" />
+      <input type="text" name="address" />
+      <input type="date" name="date" />
+      <textarea name="notes"></textarea>
+    </form>
+  </body>
+</html>
